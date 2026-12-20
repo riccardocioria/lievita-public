@@ -1,0 +1,250 @@
+{
+  "formato": 1,
+  "versione": 2026122002,
+  "sezioni": [
+    {
+      "id": "natale",
+      "nome": "Speciale Natale",
+      "sottotitolo": "Ricette di Simona Mirto · tavolartegusto.it",
+      "da": "11-01",
+      "a": "01-06",
+      "tema": "natale",
+      "nota": "Speciale Natale: ricette di Simona Mirto (tavolartegusto.it), riscritte per Lievita. I consigli vengono dai commenti di chi le ha fatte."
+    }
+  ],
+  "ricette": [
+    {
+      "id": "panettone",
+      "sec": "natale",
+      "name": "Panettone",
+      "tag": "Milano · lievito di birra, tre impasti",
+      "diff": 3,
+      "desc": "Il panettone alto e profumato, fatto in casa col lievito di birra: biga, tre impasti e una lunga lievitazione nello stampo. Serve una planetaria e una farina molto forte.",
+      "st": [["1 kg + 500 g", "due stampi di carta alti"], ["64%", "uova, tuorli e acqua"], ["Fresco 6 g", "biga e secondo impasto"], ["≈ 20 h", "a 26–28 °C"], ["170 °C", "≈ 45 min, statico"]],
+      "water": "a temperatura ambiente",
+      "fissa": {
+        "temp": "26–28 °C",
+        "dove": "Forno spento con la luce accesa e un termometro dentro. Se scende sotto i 26 °C, accendi il forno a 50 °C per qualche minuto, fai uscire l’aria calda e rimetti dentro l’impasto. A 30 °C il lievito soffre.",
+        "modi": ["ambiente", "frigo"],
+        "nomiModi": { "ambiente": "Tutto di fila", "frigo": "Una notte in frigo" }
+      },
+      "fonte": {
+        "autore": "Simona Mirto",
+        "sito": "tavolartegusto.it",
+        "url": "https://www.tavolartegusto.it/ricetta/ricetta-panettone-fatto-in-casa/",
+        "nota": "Dosi e procedimento della sua ricetta, riscritti per Lievita."
+      },
+      "ing": [
+        ["— Aromi · almeno 24 h prima"],
+        ["Miele d’acacia", 45],
+        ["Scorza grattugiata di arancia", 2, null, "arance"],
+        ["Scorza grattugiata di limone", 1, null, "limoni"],
+        ["Vaniglia, semi (o 2 cucchiai di estratto)", 1, null, "bacche"],
+        ["Rum (o Cointreau)", 1, null, "cucchiai"],
+        ["— Uvetta · almeno 10 h prima"],
+        ["Uvetta sultanina", 250],
+        ["— Biga"],
+        ["Acqua", 20],
+        ["Lievito di birra fresco", 3, null, "a temperatura ambiente da 20 min"],
+        ["Zucchero", 1],
+        ["Farina Manitoba W 450–460", 30],
+        ["— Primo impasto"],
+        ["Tuorlo", 10],
+        ["Acqua", 27],
+        ["Farina Manitoba W 450–460", 55],
+        ["Zucchero", 4],
+        ["— Secondo impasto"],
+        ["Tuorlo", 10],
+        ["Acqua", 50],
+        ["Farina Manitoba W 450–460", 100],
+        ["Lievito di birra fresco", 3],
+        ["Zucchero", 5],
+        ["— Terzo impasto"],
+        ["Uova intere", 270, null, "circa 5, pesate senza guscio"],
+        ["Tuorli", 50, null, "circa 3"],
+        ["Farina Manitoba W 450–460", 500],
+        ["Zucchero", 170],
+        ["Burro morbidissimo, meglio chiarificato", 150],
+        ["Sale fino", 11],
+        ["Arancia candita a cubetti", 100],
+        ["Cedro candito a cubetti", 50],
+        ["— Per finire"],
+        ["Burro per la scarpatura", 30],
+        ["Alcol alimentare, per conservarlo", null, null, "4 spruzzi"]
+      ],
+      "pre": [
+        {
+          "k": "prep", "ph": "Prima di iniziare", "m": 5, "prima": 1440, "tappa": "Prepara gli aromi",
+          "t": "Aromi: grattugia le scorze degli agrumi, solo la parte colorata, e mescolale con miele, vaniglia e rum. Copri e lascia a temperatura ambiente.",
+          "chk": "Più restano in infusione, più il panettone profuma: anche 3 giorni."
+        },
+        {
+          "k": "prep", "ph": "Prima di iniziare", "m": 5, "prima": 600, "tappa": "Metti l’uvetta in ammollo",
+          "t": "Uvetta: coprila con altrettanta acqua per 2–3 h, poi cambia l’acqua e ripeti altre due volte. Alla fine strizzala e falla asciugare su un canovaccio.",
+          "chk": "Gonfia e morbida, ma asciutta quando la usi."
+        }
+      ],
+      "plan": [
+        { "k": "mix", "ph": "Biga", "m": 5, "t": "Sciogli il lievito in {20} g d’acqua, poi aggiungi zucchero e farina e mescola. Forma una pallina e copri con pellicola." },
+        { "k": "rise", "ph": "Biga", "m": 90, "ml": "≈ 1h30", "tappa": "Primo impasto", "t": "Lasciala lievitare a 26–28 °C finché raddoppia.", "chk": "Il volume è raddoppiato." },
+        { "k": "mixer", "ph": "Primo impasto", "m": 5, "t": "In planetaria, con la foglia: biga, tuorlo, acqua, farina e zucchero del primo impasto. Pochi minuti, fino a una palla liscia. Copri con pellicola." },
+        { "k": "rise", "ph": "Primo impasto", "m": 180, "ml": "3–7 h", "tappa": "Secondo impasto", "t": "A 26–28 °C finché triplica. Se la casa è fresca può volerci molto di più: aspetta il volume.", "chk": "Il volume è triplicato." },
+        { "k": "mixer", "ph": "Secondo impasto", "m": 5, "t": "Sempre con la foglia: unisci tuorlo, acqua con il lievito sciolto, farina e zucchero. Pochi minuti, fino a impasto liscio. Fai una palla e lasciala nella ciotola, coperta." },
+        { "k": "rise", "ph": "Secondo impasto", "m": 210, "ml": "3–4 h", "tappa": "Terzo impasto", "t": "A 26–28 °C finché quadruplica.", "chk": "Il volume è quadruplicato." },
+        { "k": "mixer", "ph": "Terzo impasto", "m": 6, "ml": "4–6 min", "t": "Nella stessa ciotola: uova, tuorli, metà dello zucchero e la farina. Foglia a velocità medio-bassa, fino a impasto omogeneo." },
+        { "k": "mixer", "ph": "Terzo impasto", "m": 15, "ml": "15–30 min", "t": "Il resto dello zucchero e gli aromi. Lavora con la foglia finché l’impasto si aggrappa alla foglia.", "chk": "Si stacca dalle pareti e non lascia sporco nella ciotola." },
+        { "k": "fat", "ph": "Terzo impasto", "m": 20, "t": "Il burro morbidissimo a pezzetti: il successivo solo quando il precedente è assorbito. Se l’impasto si scalda, fermati e fallo riposare sul piano." },
+        { "k": "salt", "ph": "Terzo impasto", "m": 10, "t": "Ora il sale. Passa al gancio e incorda a velocità bassa, fino a impasto liscio, lucido ed elastico.", "chk": "Tirato con le dita fa un velo sottile senza strapparsi." },
+        { "k": "fill", "ph": "Terzo impasto", "m": 5, "t": "Uvetta ben asciutta e canditi. Richiudi i lembi sopra la frutta, falla girare pochi secondi, poi rovescia l’impasto sul piano.", "tip": "Se la frutta rovina l’incordatura, uniscila a mano con pieghe strette, senza strappare l’impasto." }
+      ],
+      "mano": [
+        { "k": "mix", "ph": "Biga", "m": 5, "t": "Sciogli il lievito in {20} g d’acqua, poi aggiungi zucchero e farina e mescola. Forma una pallina e copri con pellicola." },
+        { "k": "rise", "ph": "Biga", "m": 90, "ml": "≈ 1h30", "tappa": "Primo impasto", "t": "Lasciala lievitare a 26–28 °C finché raddoppia.", "chk": "Il volume è raddoppiato." },
+        { "k": "knead", "ph": "Primo impasto", "m": 8, "t": "In una ciotola: biga, tuorlo, acqua, farina e zucchero del primo impasto. Impasta fino a una palla liscia e copri." },
+        { "k": "rise", "ph": "Primo impasto", "m": 180, "ml": "3–7 h", "tappa": "Secondo impasto", "t": "A 26–28 °C finché triplica. Se la casa è fresca può volerci molto di più: aspetta il volume.", "chk": "Il volume è triplicato." },
+        { "k": "knead", "ph": "Secondo impasto", "m": 8, "t": "Unisci tuorlo, acqua con il lievito sciolto, farina e zucchero. Impasta fino a impasto liscio e lascialo nella ciotola, coperto." },
+        { "k": "rise", "ph": "Secondo impasto", "m": 210, "ml": "3–4 h", "tappa": "Terzo impasto", "t": "A 26–28 °C finché quadruplica.", "chk": "Il volume è quadruplicato." },
+        { "k": "knead", "ph": "Terzo impasto", "m": 10, "t": "Uova, tuorli, metà dello zucchero e la farina: lavora con lo sbattitore elettrico e i ganci a spirale, fino a impasto omogeneo.", "tip": "A mano è impegnativo: lo sbattitore deve essere robusto. Un piano di marmo freddo aiuta a non scaldare l’impasto." },
+        { "k": "fold", "ph": "Terzo impasto", "m": 15, "rep": 4, "t": "Il resto dello zucchero e gli aromi. Lavora con i ganci, poi ogni 15 min fai due o tre giri di pieghe dentro la ciotola.", "chk": "Si stacca dalla ciotola e tirato fa un velo sottile." },
+        { "k": "fat", "ph": "Terzo impasto", "m": 20, "t": "Il burro morbidissimo a pezzetti, con i ganci: il successivo solo quando il precedente è assorbito." },
+        { "k": "salt", "ph": "Terzo impasto", "m": 15, "t": "Il sale. Poi sbatti l’impasto sul piano e ripiegalo su se stesso, ogni 2 min, finché è liscio ed elastico. Non aggiungere farina." },
+        { "k": "fill", "ph": "Terzo impasto", "m": 5, "t": "Allarga l’impasto, distribuisci uvetta ben asciutta e canditi e richiudi con pieghe strette, senza strapparlo." }
+      ],
+      "after": [
+        { "k": "fridge", "ph": "Maturazione", "solo": "frigo", "m": 720, "mn": 480, "mx": 840, "ml": "8–14 h", "tappa": "Tira fuori l’impasto", "t": "In un contenitore imburrato e chiuso con pellicola, in frigo per la notte. Solo l’impasto: mai il panettone già nello stampo.", "chk": "In frigo matura e cresce poco: è normale." },
+        { "k": "rise", "ph": "Ripresa", "solo": "frigo", "m": 60, "ml": "40 min–1 h", "tappa": "Dividi e pirla", "t": "Lascia l’impasto coperto a temperatura ambiente prima di lavorarlo." },
+        { "k": "divide", "ph": "Pezzatura", "m": 5, "t": "Dividi l’impasto: 1100 g per lo stampo da 1 kg e 600 g per quello da 500 g, oppure 850 g per uno da 750 g." },
+        { "k": "rise", "ph": "Riposo", "m": 40, "t": "Lascia riposare i pezzi sul piano asciutto, coperti con pellicola." },
+        { "k": "shape", "ph": "Pirlatura", "m": 5, "t": "Arrotonda ogni pezzo facendolo girare tra le mani e il piano, finché la superficie è liscia e tesa. Mettilo nello stampo di carta.", "tip": "Se si attacca, ungi appena mani e tarocco con un filo d’olio di semi." },
+        { "k": "proof", "ph": "Nello stampo", "m": 540, "ml": "7–11 h", "tappa": "Controlla il panettone", "t": "Coperto, a 26–28 °C. Per ore sembra fermo: non aprire di continuo e rinnova il calore ogni 2–3 h.", "chk": "La cupola è a 1,5 cm dal bordo dello stampo. Non lasciarla andare oltre il bordo." },
+        { "k": "oven", "ph": "Forno", "t": "Forno statico a 170 °C, ben caldo. La griglia nella parte medio-bassa, circa 10 cm dal fondo." },
+        { "k": "score", "ph": "Scarpatura", "t": "Incidi una croce sulla cupola con una lama, solleva appena i quattro lembi e metti al centro {30} g di burro a pezzetti." },
+        { "k": "bake", "ph": "Cottura", "m": 45, "ml": "≈ 45 min", "t": "170 °C statico, oppure 150 °C se hai solo il ventilato. Se dopo 30 min la cupola scurisce, abbassa di 10 °C o coprila con alluminio.", "chk": "Uno spiedino lungo infilato fino al centro esce asciutto." },
+        { "k": "cool", "ph": "A testa in giù", "m": 180, "ml": "≈ 3 h", "t": "Appena sfornato, infilza la base con due ferri lunghi, a 2 cm dal fondo, e appendilo capovolto tra due pentole alte.", "chk": "Togli i ferri solo quando è freddo del tutto." },
+        { "k": "cool", "ph": "Conservazione", "t": "Spruzza 2–4 volte con alcol alimentare e chiudilo subito in pellicola, due giri, poi in un sacchetto. Dopo 6 h i profumi si sono assestati.", "chk": "Così resta morbido per 2 settimane." }
+      ],
+      "notes": [
+        ["Prima di cominciare", "Serve una planetaria con la foglia e il gancio. La farina dev’essere una Manitoba molto forte, W 450–460, con almeno il 13% di proteine: con farine più deboli l’impasto resta appiccicoso."],
+        ["Uova e burro", "Pesa uova e tuorli al grammo. Il burro chiarificato, o un burro bavarese, rende la mollica più umida e soffice."],
+        ["Senza canditi", "Si può: aggiungi 50 g di uvetta. Viene un po’ meno umido e profumato."],
+        ["Con il cioccolato", "100 g di gocce al posto di parte della frutta: in tutto la frutta resta 400–450 g. Il cioccolato rende la mollica più compatta."],
+        ["Con il lievito madre", "100–150 g di lievito madre solido al posto della biga, e niente altro lievito. I tempi si allungano."],
+        ["Due panettoni insieme", "Cuocili sullo stesso ripiano del forno."]
+      ],
+      "consigli": [
+        ["La farina conta", "Con una farina W 350 molti hanno avuto un impasto appiccicoso che non si pirlava. Chi trova solo farine deboli aggiunge glutine puro, fino a circa il 15% di proteine."],
+        ["Non togliere i canditi", "Senza canditi il panettone viene più asciutto e compatto. Il cioccolato all’85% secca: meglio un 70%."],
+        ["Fermati al bordo", "Lasciato solo per 13 ore, un panettone è uscito dallo stampo, si è sgonfiato e sapeva di acido. Altri hanno visto collassare la cupola. Inforna quando arriva a 1,5 cm dal bordo."],
+        ["Una notte in frigo", "Chi ha messo l’impasto in frigo per 12 h prima di pirlarlo, e poi 2h30 a temperatura ambiente, ha avuto panettoni più alti."],
+        ["Gli orari veri", "C’è chi ha cominciato alle 6 e infornato alle 21:30, e chi ha cominciato alle 13 e infornato alle 6 del mattino. Conta un’ora di margine per ogni lievitazione."],
+        ["Il termometro a sonda", "Più di una persona ha letto 40 °C al cuore dopo 45 min: le sonde economiche sbagliano. Uno spiedino lungo è più affidabile, e 10 min di forno in più lo seccano."],
+        ["La macchina", "Uno sbattitore da 450 W non ce la fa. Anche una planetaria robusta può faticare con la foglia: passa al gancio. Qualcuno ci è riuscito a mano, con pazienza."]
+      ]
+    },
+    {
+      "id": "pandoro",
+      "sec": "natale",
+      "name": "Pandoro",
+      "tag": "Verona · sfogliato col burro",
+      "diff": 3,
+      "desc": "Il pandoro a stella, soffice e burroso: tre impasti, una lunga notte in frigo e quattro pieghe col burro, come una sfoglia. Serve una planetaria e una farina molto forte.",
+      "st": [["1 stampo", "a stella da 1 kg"], ["53%", "uova, tuorlo e acqua"], ["Fresco 11 g", "pre-impasto e primo impasto"], ["≈ 36 h", "a 26–28 °C e frigo"], ["170 + 160 °C", "15 + 20 min"]],
+      "water": "a temperatura ambiente",
+      "fissa": {
+        "temp": "26–28 °C",
+        "dove": "Forno spento con la luce accesa e un termometro dentro. Se scende sotto i 26 °C, accendi il forno a 50 °C per qualche minuto, fai uscire l’aria calda e rimetti dentro l’impasto. A 30 °C il lievito soffre.",
+        "modi": ["frigo"]
+      },
+      "fonte": {
+        "autore": "Simona Mirto",
+        "sito": "tavolartegusto.it",
+        "url": "https://www.tavolartegusto.it/ricetta/pandoro-fatto-in-casa/",
+        "nota": "Dosi e procedimento della sua ricetta, riscritti per Lievita."
+      },
+      "ing": [
+        ["— Aromi · almeno 12 h prima"],
+        ["Scorza grattugiata di arancia", 2, null, "arance"],
+        ["Miele d’acacia", 2, null, "cucchiai"],
+        ["Estratto di vaniglia (o i semi di 1 bacca)", 2, null, "cucchiai"],
+        ["Rum", 1, null, "cucchiai"],
+        ["— Pre-impasto"],
+        ["Farina Manitoba W 460", 50],
+        ["Acqua", 60],
+        ["Lievito di birra fresco", 8],
+        ["Zucchero", 10],
+        ["Tuorlo", 20],
+        ["— Primo impasto"],
+        ["Farina Manitoba W 460", 200],
+        ["Lievito di birra fresco", 3],
+        ["Acqua", 10],
+        ["Zucchero", 25],
+        ["Burro morbidissimo", 30],
+        ["Uovo intero", 50],
+        ["— Secondo impasto"],
+        ["Farina Manitoba W 460", 200],
+        ["Zucchero", 100],
+        ["Uova intere", 100, null, "circa 2, pesate senza guscio"],
+        ["Sale fino", 8],
+        ["— Sfogliatura"],
+        ["Burro semi-morbido", 140],
+        ["— Per finire"],
+        ["Burro per lo stampo", null, null, "q.b."],
+        ["Zucchero a velo vanigliato", 3, null, "cucchiai"],
+        ["Alcol alimentare, per conservarlo", null, null, "4 spruzzi"]
+      ],
+      "pre": [
+        {
+          "k": "prep", "ph": "Prima di iniziare", "m": 5, "prima": 720, "tappa": "Prepara gli aromi",
+          "t": "Aromi: grattugia la scorza delle arance, solo la parte colorata, e mescolala con miele, vaniglia e rum. Copri e lascia a temperatura ambiente."
+        }
+      ],
+      "plan": [
+        { "k": "mix", "ph": "Pre-impasto", "m": 5, "t": "Sciogli il lievito nei {60} g d’acqua, poi aggiungi zucchero, tuorlo e farina. Mescola e copri con pellicola." },
+        { "k": "rise", "ph": "Pre-impasto", "m": 60, "ml": "≈ 1 h", "tappa": "Primo impasto", "t": "In un posto tiepido finché raddoppia.", "chk": "Ha raddoppiato e in superficie ci sono tante bollicine." },
+        { "k": "mixer", "ph": "Primo impasto", "m": 10, "t": "Nella ciotola del pre-impasto: il lievito sciolto in {10} g d’acqua, la farina, lo zucchero, l’uovo e il burro morbidissimo. Foglia, fino a impasto liscio. Copri." },
+        { "k": "rise", "ph": "Primo impasto", "m": 150, "ml": "2–3 h", "tappa": "Secondo impasto", "t": "A 26–28 °C finché raddoppia.", "chk": "Il volume è raddoppiato." },
+        { "k": "mixer", "ph": "Secondo impasto", "m": 20, "ml": "15–25 min", "t": "Farina, zucchero e aromi: pochi secondi con la foglia. Poi le uova, poco alla volta, e per ultimo il sale. Lavora finché l’impasto è liscio ed elastico e lascia pulite le pareti.", "chk": "Tirato con le dita fa un velo sottile." },
+        { "k": "rise", "ph": "Secondo impasto", "m": 120, "ml": "≈ 2 h", "tappa": "Metti l’impasto in frigo", "t": "In una ciotola coperta, in un posto tiepido, quasi fino al raddoppio." }
+      ],
+      "mano": [
+        { "k": "mix", "ph": "Pre-impasto", "m": 5, "t": "Sciogli il lievito nei {60} g d’acqua, poi aggiungi zucchero, tuorlo e farina. Mescola e copri con pellicola." },
+        { "k": "rise", "ph": "Pre-impasto", "m": 60, "ml": "≈ 1 h", "tappa": "Primo impasto", "t": "In un posto tiepido finché raddoppia.", "chk": "Ha raddoppiato e in superficie ci sono tante bollicine." },
+        { "k": "knead", "ph": "Primo impasto", "m": 10, "t": "Nella ciotola del pre-impasto: il lievito sciolto in {10} g d’acqua, la farina, lo zucchero, l’uovo e il burro morbidissimo. Impasta fino a impasto liscio e copri." },
+        { "k": "rise", "ph": "Primo impasto", "m": 150, "ml": "2–3 h", "tappa": "Secondo impasto", "t": "A 26–28 °C finché raddoppia.", "chk": "Il volume è raddoppiato." },
+        { "k": "knead", "ph": "Secondo impasto", "m": 15, "t": "Farina, zucchero e aromi, poi le uova poco alla volta e per ultimo il sale. Lavora con lo sbattitore elettrico e i ganci a spirale.", "tip": "A mano è impegnativo, ma si può: serve uno sbattitore robusto e pazienza." },
+        { "k": "fold", "ph": "Secondo impasto", "m": 15, "rep": 4, "t": "Ogni 15 min fai due o tre giri di pieghe dentro la ciotola, finché l’impasto è liscio ed elastico.", "chk": "Tirato con le dita fa un velo sottile." },
+        { "k": "rise", "ph": "Secondo impasto", "m": 120, "ml": "≈ 2 h", "tappa": "Metti l’impasto in frigo", "t": "In una ciotola coperta, in un posto tiepido, quasi fino al raddoppio." }
+      ],
+      "after": [
+        { "k": "fridge", "ph": "Frigo", "m": 1080, "mn": 720, "mx": 2160, "ml": "12–36 h", "tappa": "Tira fuori l’impasto", "t": "Sgonfia l’impasto con un pugno, fai una palla e rimettilo in ciotola con pellicola. Avvolgi la ciotola in due canovacci e mettila sul ripiano più alto del frigo.", "chk": "In frigo cresce poco: è normale." },
+        { "k": "rise", "ph": "Ripresa", "m": 60, "ml": "almeno 1 h", "tappa": "Sfogliatura", "t": "Rovescia l’impasto sul piano e lascialo a temperatura ambiente prima di lavorarlo." },
+        { "k": "roll", "ph": "Sfogliatura", "m": 10, "t": "Sul piano appena infarinato stendi l’impasto in un quadrato spesso 2 cm. Metti al centro {140} g di burro semi-morbido e chiudilo a pacchetto, sigillando bene. Stendi fino a 1 cm e piega a portafoglio." },
+        { "k": "fridge", "ph": "Sfogliatura", "m": 45, "ml": "40–50 min", "t": "Avvolgi in pellicola e metti in frigo." },
+        { "k": "fold", "ph": "Sfogliatura", "m": 55, "rep": 3, "t": "Stendi di nuovo, sempre nello stesso verso, piega a portafoglio e rimetti in frigo per 40–50 min. Ripeti finché le pieghe sono quattro in tutto.", "chk": "Il burro resta chiuso dentro e non esce dai bordi." },
+        { "k": "divide", "ph": "Pezzatura", "m": 5, "t": "Per lo stampo da 1 kg usa tutto l’impasto. Per uno da 750 g pesane 850 g, per uno da 500 g 600 g: il resto si congela e diventa brioche." },
+        { "k": "shape", "ph": "Pirlatura", "m": 5, "t": "Arrotonda l’impasto tra le mani e il piano. Mettilo nello stampo imburrato con cura, con la parte liscia verso il fondo." },
+        { "k": "proof", "ph": "Nello stampo", "m": 720, "ml": "10–14 h", "tappa": "Controlla il pandoro", "t": "Coperto con pellicola, a 26–28 °C, finché arriva al bordo dello stampo.", "chk": "L’impasto arriva ai bordi dello stampo.", "tip": "A volte servono molte più ore: aspetta il volume, non l’orologio." },
+        { "k": "oven", "ph": "Forno", "t": "Forno statico a 170 °C, ben caldo. La griglia nella parte medio-bassa, circa 10 cm dal fondo." },
+        { "k": "bake", "ph": "Cottura", "m": 35, "ml": "≈ 35 min", "t": "15 min a 170 °C, poi a 160 °C per altri 20 min circa. Se a metà cottura scurisce, copri con un foglio di alluminio.", "chk": "Uno spiedino lungo, infilato fino in fondo e in più punti, esce asciutto." },
+        { "k": "cool", "ph": "Raffreddamento", "m": 120, "ml": "almeno 2 h", "t": "Lascialo nello stampo 5 min, poi sformalo su una griglia e lascialo raffreddare del tutto." },
+        { "k": "cool", "ph": "Conservazione", "t": "Freddo, chiudilo in pellicola a contatto, due giri, senza zucchero a velo: si conserva una settimana. Con 3–4 spruzzi di alcol alimentare prima di chiuderlo, 15 giorni. Lo zucchero a velo va messo prima di servirlo." }
+      ],
+      "notes": [
+        ["Prima di cominciare", "Serve una planetaria con la foglia. La farina dev’essere una Manitoba molto forte, W 460 (va bene anche W 500): con farine più deboli il risultato non è garantito."],
+        ["Il burro", "Morbidissimo nell’impasto, semi-morbido nella sfogliatura. Se è troppo molle o l’impasto si scalda, il burro si separa e cola in cottura."],
+        ["Gocce di cioccolato", "100 g, dopo l’ultima incordatura e prima di metterlo nello stampo."],
+        ["Due pandori", "Raddoppia tutto, anche il burro della sfogliatura, e cuocili sullo stesso ripiano del forno."],
+        ["Con il lievito madre", "100 g al posto del lievito di birra: il resto resta uguale, i tempi si allungano."]
+      ],
+      "consigli": [
+        ["Arancia o limone", "Più di una persona ha trovato amaro il retrogusto delle due arance. Chi ha usato la scorza fine di un solo limone l’ha trovato più delicato."],
+        ["Le ore si allungano", "In molti hanno aspettato 20–24 h nello stampo, e dopo un giorno di frigo l’impasto era cresciuto pochissimo: era tutto normale."],
+        ["Se si siede", "Di solito non era cotto: lo spiedino era troppo corto. Infilalo fino in fondo e in più punti."],
+        ["Pesa le uova", "Con uova di misure diverse l’impasto è diventato appiccicoso e non si è più ripreso."],
+        ["Senza planetaria", "Sbattitore con i ganci a spirale, e ogni 15 min due o tre giri di pieghe nella ciotola, per 3–4 volte."],
+        ["Il lievito fresco", "Congelato appena comprato, resta come nuovo."],
+        ["Si impara", "Il primo è venuto discreto, il secondo buono, il terzo eccezionale."]
+      ]
+    }
+  ]
+}
